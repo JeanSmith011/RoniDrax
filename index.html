@@ -9,13 +9,14 @@
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; background: #0a0a0a; color: #fff; font-family: Arial, sans-serif; }
-    header { min-height: clamp(112px, 14vw, 168px); display: grid; align-items: end;
-      background: #0a0a0a; }
-    h1 { margin: 0 auto; text-transform: uppercase; font-size: clamp(2.4rem, 8vw, 4rem); letter-spacing: -.06em; text-shadow: 0 2px 14px #000; }
+    header { padding: clamp(24px, 5vw, 44px) 20px 0; }
+    h1 { margin: 0 auto; width: min(100%, 432px); }
+    h1 img { width: 100%; height: auto; }
     main { width: min(100% - 32px, 500px); margin: 0 auto; }
     .social { display: flex; justify-content: center; gap: 14px; margin: 16px 0 28px; }
     .social a { width: 46px; height: 46px; display: grid; place-items: center; }
-    .social img { width: 32px; }
+    .social img { width: 32px; filter: brightness(0) invert(85%); }
+    .social a:focus-visible img, .social a:hover img { filter: brightness(0) invert(100%); }
     h2 { text-align: center; text-transform: uppercase; font-size: .88rem; letter-spacing: .16em; margin: 0 0 15px; }
     .links { display: grid; gap: 12px; }
     a { color: #fff; border-radius: 8px; }
@@ -29,7 +30,7 @@
   </style>
 </head>
 <body>
-  <header><h1>Roni Drax</h1></header>
+  <header><h1><img src="assets/drax-prata.png" alt="Roni Drax" fetchpriority="high"></h1></header>
   <main>
     <nav class="social" aria-label="Redes sociais">
         <a href="https://www.instagram.com/roni_drax?igsh=MXBtYTUxb3BwNndoaQ=="><img src="https://assets.cdn.filesafe.space/SujdVCByDFXfEvKWoaip/media/681241a334e8d4d4800902aa.png" alt="Instagram"></a>
