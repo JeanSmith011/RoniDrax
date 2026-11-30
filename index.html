@@ -24,6 +24,32 @@
     .links a { display: block; background: #191919; min-height: 48px; overflow: hidden; }
     img { display: block; max-width: 100%; }
     .links img { width: 100%; }
+    .grupo-amigos { position: relative; container-type: inline-size; }
+    /* Reuse the green area below the baked-in lettering to preserve the banner artwork. */
+    .grupo-amigos::before {
+      content: "";
+      position: absolute;
+      inset: 27% 0 29%;
+      background: url("https://i.postimg.cc/xCsV8Dwn/toque-1.png") left 95% / 100% 380% no-repeat;
+      mask-image:
+        linear-gradient(to right, transparent 50%, #000 52.5%, #000 85%, transparent 87%),
+        linear-gradient(to bottom, transparent, #000 13%, #000 87%, transparent);
+      mask-composite: intersect;
+    }
+    .grupo-amigos-texto {
+      position: absolute;
+      top: 50%;
+      left: 68.5%;
+      transform: translate(-50%, -50%);
+      display: grid;
+      gap: .8cqw;
+      text-align: center;
+      white-space: nowrap;
+      text-shadow: 0 1px 2px #064100;
+      font-size: 2.25cqw;
+      line-height: 1.1;
+    }
+    .grupo-amigos-texto strong { font-size: 3cqw; }
     .banner-consultoria {
       aspect-ratio: 4.25 / 1;
       object-fit: contain;
@@ -69,7 +95,13 @@
     </nav>
     <h2 id="links">Meus links</h2>
     <nav class="links" aria-labelledby="links">
-        <a href="https://wa.me/5511949495218?text=quero%20participar%20do%20close%20friends"><img src="https://i.postimg.cc/xCsV8Dwn/toque-1.png" alt="Close Friends do Roni Drax"></a>
+        <a class="grupo-amigos" href="https://wa.me/5511949495218?text=quero%20participar%20do%20close%20friends">
+          <img src="https://i.postimg.cc/xCsV8Dwn/toque-1.png" alt="">
+          <span class="grupo-amigos-texto">
+            <strong>Grupo de amigos do DraX</strong>
+            <span>Toque para entrar</span>
+          </span>
+        </a>
         <a class="consultoria-link" href="https://wa.me/5511949495218"><img class="banner-consultoria" src="assets/time-draxfitness-dourado.png" alt="Consultoria Time DraxFitness pelo WhatsApp"><span class="consultoria-legenda" aria-hidden="true">Consultoria</span></a>
         <a href="https://wa.me/5511972489932?text=Olá%2C+vim+do+Instagram+e+gostaria+de+saber+mais+sobre+as+roupas"><img src="https://i.postimg.cc/cLsyzbdx/toque.png0" alt="Roupas Roni Drax"></a>
         <a class="growth" href="https://www.gsuplementos.com.br/?" aria-label="Growth Supplements, cupom de desconto DRAX"><img src="https://i.postimg.cc/kgKpp6vk/toque-3.png" alt=""><span class="cupom-growth" aria-hidden="true">DRAX</span></a>
