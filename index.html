@@ -37,11 +37,22 @@
       position: absolute;
       left: 15.7%;
       top: 56%;
-      transform: translateX(-50%);
-      font: 800 4.1cqw/1 Arial, sans-serif;
-      letter-spacing: .045em;
-      color: #08baff;
-      text-shadow: 0 1px 2px #031940, 0 0 .18em #065de6;
+      transform: translateX(-50%) skewX(-8deg);
+      font: 900 4.1cqw/1 Arial, sans-serif;
+      letter-spacing: .035em;
+      color: #00beff;
+      filter: drop-shadow(.035em .055em 0 #0745cf)
+              drop-shadow(0 0 .09em #008aff)
+              drop-shadow(0 0 .19em #123bff);
+    }
+    @supports (background-clip: text) or (-webkit-background-clip: text) {
+      .cupom-growth {
+        background: linear-gradient(105deg, #00f1ff 3%, #00baff 40%, #068aff 70%, #0751ef 100%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        -webkit-text-stroke: .02em #09c9ff;
+      }
     }
   </style>
 </head>
