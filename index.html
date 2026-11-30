@@ -26,8 +26,9 @@
     .links img { width: 100%; }
     .banner-consultoria {
       aspect-ratio: 4.25 / 1;
-      object-fit: cover;
-      object-position: center top;
+      object-fit: contain;
+      object-position: center;
+      background: #000;
     }
     @media (hover: hover) { nav a:hover { filter: brightness(1.12); } }
     footer { text-align: center; margin: 38px 16px 26px; color: #aaa; font-size: .78rem; line-height: 1.7; }
@@ -54,6 +55,8 @@
         -webkit-text-stroke: .02em #09c9ff;
       }
     }
+    .consultoria-link { position: relative; container-type: inline-size; }
+    .consultoria-legenda { position: absolute; left: 50%; bottom: 10%; transform: translateX(-50%); color: #ffe4a1; font: 600 clamp(10px, 2.5cqw, 13px)/1 Arial, sans-serif; letter-spacing: .08em; }
   </style>
 </head>
 <body>
@@ -66,8 +69,8 @@
     </nav>
     <h2 id="links">Meus links</h2>
     <nav class="links" aria-labelledby="links">
-        <a href="https://wa.me/551197289932?text=Olá%2C+vim+do+Instagram+e+gostaria+de+saber+mais+sobre+o+close+friends!"><img src="https://i.postimg.cc/xCsV8Dwn/toque-1.png" alt="Close Friends do Roni Drax"></a>
-        <a href="https://wa.me/5511949495218"><img class="banner-consultoria" src="assets/time-draxfitness-dourado.png" alt="Consultoria Time DraxFitness pelo WhatsApp"></a>
+        <a href="https://wa.me/5511949495218?text=quero%20participar%20do%20close%20friends"><img src="https://i.postimg.cc/xCsV8Dwn/toque-1.png" alt="Close Friends do Roni Drax"></a>
+        <a class="consultoria-link" href="https://wa.me/5511949495218"><img class="banner-consultoria" src="assets/time-draxfitness-dourado.png" alt="Consultoria Time DraxFitness pelo WhatsApp"><span class="consultoria-legenda" aria-hidden="true">Consultoria</span></a>
         <a href="https://wa.me/5511972489932?text=Olá%2C+vim+do+Instagram+e+gostaria+de+saber+mais+sobre+as+roupas"><img src="https://i.postimg.cc/cLsyzbdx/toque.png0" alt="Roupas Roni Drax"></a>
         <a class="growth" href="https://www.gsuplementos.com.br/?" aria-label="Growth Supplements, cupom de desconto DRAX"><img src="https://i.postimg.cc/kgKpp6vk/toque-3.png" alt=""><span class="cupom-growth" aria-hidden="true">DRAX</span></a>
         <a href="https://wa.me/5511915965400?text=Ol%C3%A1!%20Vim%20pelo%20link%20do%20Drax.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20+💚"><img src="https://i.postimg.cc/V5Py4tRN/toque-5.png" alt="Produtos parceiros do Roni Drax"></a>
