@@ -27,6 +27,11 @@
     @media (hover: hover) { nav a:hover { filter: brightness(1.12); } }
     footer { text-align: center; margin: 38px 16px 26px; color: #aaa; font-size: .78rem; line-height: 1.7; }
     footer a { color: inherit; }
+    .consultoria { display: block; position: relative; overflow: hidden; }
+    .consultoria .retoque { position: absolute; inset: 0; pointer-events: none;
+      background: url("assets/consultoria-retoque.png") center / 100% 157% no-repeat; }
+    .consultoria .pessoa { clip-path: polygon(53.7% 12%, 58.6% 12%, 58.9% 27%, 61.6% 37%, 62.1% 58%, 60.1% 65%, 61.5% 100%, 53.3% 100%, 53.7% 65%, 52.8% 59%, 52.1% 51%, 52.3% 37%, 54.7% 29%); }
+    .consultoria .texto { clip-path: inset(4% 2.5% 74% 73%); }
   </style>
 </head>
 <body>
@@ -40,7 +45,7 @@
     <h2 id="links">Meus links</h2>
     <nav class="links" aria-labelledby="links">
         <a href="https://wa.me/551197289932?text=Olá%2C+vim+do+Instagram+e+gostaria+de+saber+mais+sobre+o+close+friends!"><img src="https://i.postimg.cc/xCsV8Dwn/toque-1.png" alt="Close Friends do Roni Drax"></a>
-        <a href="https://wa.me/5511972489932?text=Olá%2C+vim+do+Instagram+e+gostaria+de+saber+mais+sobre+a+consultoria!"><img src="https://i.postimg.cc/T37DLCt6/toque-9.png" alt="Team Drax Consultoria"></a>
+        <a href="https://wa.me/5511972489932?text=Olá%2C+vim+do+Instagram+e+gostaria+de+saber+mais+sobre+a+consultoria!"><span class="consultoria"><img src="https://i.postimg.cc/T37DLCt6/toque-9.png" alt="Team Drax Consultoria"><span class="retoque pessoa" aria-hidden="true"></span><span class="retoque texto" aria-hidden="true"></span></span></a>
         <a href="https://wa.me/5511972489932?text=Olá%2C+vim+do+Instagram+e+gostaria+de+saber+mais+sobre+as+roupas"><img src="https://i.postimg.cc/cLsyzbdx/toque.png0" alt="Roupas Roni Drax"></a>
         <a href="https://www.gsuplementos.com.br/?"><img src="https://i.postimg.cc/kgKpp6vk/toque-3.png" alt="Growth Supplements"></a>
         <a href="https://wa.me/5511915965400?text=Ol%C3%A1!%20Vim%20pelo%20link%20do%20Drax.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20+💚"><img src="https://i.postimg.cc/V5Py4tRN/toque-5.png" alt="Produtos parceiros do Roni Drax"></a>
