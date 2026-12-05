@@ -65,23 +65,31 @@
 
     @media (prefers-reduced-motion: no-preference) {
       @keyframes entrada {
-        from { opacity: 0; transform: translateY(8px); }
+        from { opacity: 0; transform: translateY(14px); }
         to { opacity: 1; transform: translateY(0); }
       }
 
       header, .social, main > h2, .links > a, footer {
-        animation: entrada 520ms cubic-bezier(.22, 1, .36, 1) backwards;
+        animation: entrada 740ms cubic-bezier(.2, .65, .3, 1) backwards;
       }
 
-      .social { animation-delay: 65ms; }
-      main > h2 { animation-delay: 130ms; }
-      .links > a { animation-delay: 160ms; }
-      .links > a:nth-child(2) { animation-delay: 215ms; }
-      .links > a:nth-child(3) { animation-delay: 270ms; }
-      .links > a:nth-child(4) { animation-delay: 325ms; }
-      .links > a:nth-child(n + 5), footer { animation-delay: 380ms; }
+      header { animation-duration: 900ms; }
+      .social { animation-delay: 100ms; }
+      main > h2 { animation-delay: 155ms; }
+      .links > a { animation-delay: 205ms; transition: scale 260ms ease-out, filter 260ms ease-out; }
+      .links > a:nth-child(2) { animation-delay: 270ms; }
+      .links > a:nth-child(3) { animation-delay: 335ms; }
+      .links > a:nth-child(4) { animation-delay: 400ms; }
+      .links > a:nth-child(n + 5) { animation-delay: 465ms; }
+      footer { animation-delay: 530ms; }
 
       .social:focus-within, .links > a:focus-within { animation: none; }
+
+      @media (hover: hover) and (pointer: fine) {
+        .links > a:hover { scale: 1.012; }
+      }
+
+      .links > a:active { scale: .99; transition-duration: 100ms; }
     }
   </style>
 </head>
