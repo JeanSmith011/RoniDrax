@@ -65,23 +65,23 @@
 
     @media (prefers-reduced-motion: no-preference) {
       @keyframes entrada {
-        from { opacity: 0; transform: translateY(10px); }
+        from { opacity: 0; transform: translateY(8px); }
         to { opacity: 1; transform: translateY(0); }
       }
 
       header, .social, main > h2, .links > a, footer {
-        animation: entrada 420ms ease-out backwards;
+        animation: entrada 520ms cubic-bezier(.22, 1, .36, 1) backwards;
       }
 
       .social { animation-delay: 65ms; }
       main > h2 { animation-delay: 130ms; }
-      .links > a { animation-delay: 195ms; }
-      .links > a:nth-child(2) { animation-delay: 260ms; }
-      .links > a:nth-child(3) { animation-delay: 325ms; }
-      .links > a:nth-child(4) { animation-delay: 390ms; }
-      .links > a:nth-child(n + 5), footer { animation-delay: 455ms; }
+      .links > a { animation-delay: 160ms; }
+      .links > a:nth-child(2) { animation-delay: 215ms; }
+      .links > a:nth-child(3) { animation-delay: 270ms; }
+      .links > a:nth-child(4) { animation-delay: 325ms; }
+      .links > a:nth-child(n + 5), footer { animation-delay: 380ms; }
 
-      .links > a:focus-within { animation: none; }
+      .social:focus-within, .links > a:focus-within { animation: none; }
     }
   </style>
 </head>
@@ -104,6 +104,6 @@
         <a href="https://wa.me/5511915965400?text=Ol%C3%A1!%20Vim%20pelo%20link%20do%20Drax.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20+💚"><img src="https://i.postimg.cc/V5Py4tRN/toque-5.png" alt="Produtos parceiros do Roni Drax"></a>
     </nav>
   </main>
-  <footer>© 2026 Roni Drax<br>Criado por Jean Santos</footer>
+  <footer>© 2026 Roni Drax</footer>
 </body>
 </html>
