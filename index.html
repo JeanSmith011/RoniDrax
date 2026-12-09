@@ -91,6 +91,40 @@
 
       .links > a:active { scale: .99; transition-duration: 100ms; }
     }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .social a {
+        position: relative;
+        --spark-delay: 900ms;
+      }
+
+      .social a:nth-child(2) { --spark-delay: 2250ms; }
+      .social a:nth-child(3) { --spark-delay: 3600ms; }
+
+      .social a::before, .social a::after {
+        content: "";
+        position: absolute;
+        pointer-events: none;
+        background: #fff0c5;
+        clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+        opacity: 0;
+        animation: brilho-social 4.8s ease-in-out var(--spark-delay) infinite;
+      }
+
+      .social a::before { width: 11px; height: 11px; top: 1px; right: 1px; }
+      .social a::after {
+        width: 8px;
+        height: 8px;
+        bottom: 2px;
+        left: 1px;
+        animation-delay: calc(var(--spark-delay) + 190ms);
+      }
+
+      @keyframes brilho-social {
+        0%, 20%, 100% { opacity: 0; transform: scale(.4); }
+        9% { opacity: .95; transform: scale(1); }
+      }
+    }
   </style>
 </head>
 <body>
