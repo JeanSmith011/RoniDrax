@@ -95,40 +95,34 @@
     @media (prefers-reduced-motion: no-preference) {
       .social a {
         position: relative;
-        --spark-delay: .65s;
+        --spark-delay: 900ms;
       }
 
-      .social a:nth-child(3) { --spark-delay: 2.35s; }
-      .social a:nth-child(2) { --spark-delay: 4.05s; }
+      .social a:nth-child(2) { --spark-delay: 2250ms; }
+      .social a:nth-child(3) { --spark-delay: 3600ms; }
 
       .social a::before, .social a::after {
         content: "";
         position: absolute;
-        top: 50%;
-        left: 50%;
-        width: 11px;
-        height: 11px;
-        margin: -5.5px;
         pointer-events: none;
         background: #fff0c5;
         clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
         opacity: 0;
-        --spark-scale: 1;
-        --spark-opacity: .95;
-        animation: brilho-social 5.6s linear var(--spark-delay) infinite;
+        animation: brilho-social 4.8s ease-in-out var(--spark-delay) infinite;
       }
 
+      .social a::before { width: 11px; height: 11px; top: 1px; right: 1px; }
       .social a::after {
-        --spark-scale: .56;
-        --spark-opacity: .65;
-        animation-delay: calc(var(--spark-delay) + 90ms);
+        width: 8px;
+        height: 8px;
+        bottom: 2px;
+        left: 1px;
+        animation-delay: calc(var(--spark-delay) + 190ms);
       }
 
       @keyframes brilho-social {
-        0% { opacity: 0; transform: rotate(-105deg) translateX(22px) rotate(105deg) scale(var(--spark-scale)); }
-        3% { opacity: var(--spark-opacity); }
-        23% { opacity: var(--spark-opacity); }
-        27%, 100% { opacity: 0; transform: rotate(255deg) translateX(22px) rotate(-255deg) scale(var(--spark-scale)); }
+        0%, 20%, 100% { opacity: 0; transform: scale(.4); }
+        9% { opacity: .95; transform: scale(1); }
       }
     }
   </style>
